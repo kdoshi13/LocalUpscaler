@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group android:translateX="22" android:translateY="22">
+        <!-- Photo Canvas Frame -->
+        <path
+            android:fillColor="#38BDF8"
+            android:pathData="M12,4 C7.58,4 4,7.58 4,12 L4,52 C4,56.42 7.58,60 12,60 L52,60 C56.42,60 60,56.42 60,52 L60,12 C60,7.58 56.42,4 52,4 L12,4 Z M12,8 L52,8 C54.21,8 56,9.79 56,12 L56,52 C56,54.21 54.21,56 52,56 L12,56 C9.79,56 8,54.21 8,52 L8,12 C8,9.79 9.79,8 12,8 Z" />
+        <!-- Mountain/Landscape detail -->
+        <path
+            android:fillColor="#E0E7FF"
+            android:pathData="M14,48 L26,32 L34,42 L42,30 L50,48 Z" />
+        <!-- Sparkle 1 Top Right (Upscale Magic AI) -->
+        <path
+            android:fillColor="#F43F5E"
+            android:pathData="M52,2 C52,7 57,12 62,12 C57,12 52,17 52,22 C52,17 47,12 42,12 C47,12 52,7 52,2 Z" />
+        <!-- Sparkle 2 Small -->
+        <path
+            android:fillColor="#FACC15"
+            android:pathData="M20,12 C20,14.5 22.5,17 25,17 C22.5,17 20,19.5 20,22 C20,19.5 17.5,17 15,17 C17.5,17 20,14.5 20,12 Z" />
+    </group>
+</vector>
